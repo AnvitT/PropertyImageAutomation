@@ -29,20 +29,21 @@ This project automates the collection, processing, and posting of property image
 
 ---
 
-## 2. Demo Link, GitHub Repo, or Screenshots
+## 2. GitHub Repo and Screenshots
 
 - **GitHub Repo:**  
-  [PLACEHOLDER: Add your GitHub repository link here]
+  https://github.com/AnvitT/PropertyImageAutomation.git
 
 - **Screenshots:**  
-  - [PLACEHOLDER: Screenshot of folder structure in VS Code]
-  - [PLACEHOLDER: Screenshot of terminal running main.py]
-  - [PLACEHOLDER: Screenshot of output directory]
-  - [PLACEHOLDER: Screenshot of social media post]
+  - ![Folder Structure](image.png)
+  - ![Terminal output](image-1.png)
+  - ![Terminal output](image-2.png)
+  - ![Terminal output](image-3.png)
+  - ![Terminal output](image-4.png)
+  - ![Terminal output](image-5.png)
+  - ![Terminal output](image-6.png)
 
-- **Demo Link:**  
-  [PLACEHOLDER: Add your demo video or deployed link here]
+  Post Summary Output:
+  - [Post Summary Output](output/posts_summary.txt)
 
----
 
-Feel free to replace the placeholders with your actual links and screenshots before submission.
